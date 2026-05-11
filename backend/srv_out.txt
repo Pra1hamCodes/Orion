@@ -1,0 +1,113 @@
+ [analytics] cache written -> D:\Orion\orion\data\analytics_cache.json
+[inference] Load failed: No module named 'torch' — using fallback
+INFO:     127.0.0.1:51715 - "GET /api/metrics/confusion/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51717 - "GET /api/metrics/roc/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51719 - "GET /api/metrics/folds/m3 HTTP/1.1" 200 OK
+[analytics] cache written -> D:\Orion\orion\data\analytics_cache.json
+[inference] Load failed: No module named 'torch' — using fallback
+INFO:     127.0.0.1:58072 - "GET /api/metrics/folds/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61454 - "GET /api/metrics/roc/m2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61455 - "GET /api/metrics/folds/m2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58071 - "GET /api/metrics/confusion/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58070 - "GET /api/metrics/roc/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61453 - "GET /api/metrics/confusion/m2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61444 - "GET /api/metrics/confusion/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49752 - "GET /api/metrics/roc/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60120 - "GET /api/metrics/confusion/m2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60119 - "GET /api/metrics/folds/m2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60117 - "GET /api/metrics/folds/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60118 - "GET /api/metrics/roc/m2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65411 - "GET /api/metrics/roc/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65410 - "GET /api/metrics/confusion/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65412 - "GET /api/metrics/folds/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55145 - "GET /api/metrics/roc/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55144 - "GET /api/metrics/confusion/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55146 - "GET /api/metrics/folds/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62511 - "GET /api/metrics/confusion/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62513 - "GET /api/metrics/roc/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62514 - "GET /api/metrics/folds/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61429 - "GET /api/metrics/confusion/m2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61430 - "GET /api/metrics/roc/m2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61432 - "GET /api/metrics/folds/m2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56080 - "GET /api/metrics/folds/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56078 - "GET /api/metrics/confusion/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56079 - "GET /api/metrics/roc/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63889 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63891 - "GET /api/dataset?page=1&limit=1 HTTP/1.1" 200 OK
+ INFO:     127.0.0.1:56019 - "GET /api/metrics/confusion/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56020 - "GET /api/metrics/folds/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51164 - "GET /api/metrics/confusion/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51166 - "GET /api/metrics/folds/m4 HTTP/1.1" 200 OK
+[analytics] cache written -> D:\Orion\orion\data\analytics_cache.json
+[inference] Load failed: No module named 'torch' — using fallback
+INFO:     127.0.0.1:60458 - "GET /api/metrics/confusion/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60459 - "GET /api/metrics/folds/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60911 - "GET /api/metrics/confusion/m2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60912 - "GET /api/metrics/folds/m2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64827 - "GET /api/metrics/confusion/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64828 - "GET /api/metrics/folds/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49676 - "GET /api/metrics/confusion/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49680 - "GET /api/metrics/folds/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64813 - "GET /api/metrics/confusion/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64814 - "GET /api/metrics/folds/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54155 - "GET /api/metrics/confusion/m2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54156 - "GET /api/metrics/folds/m2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59126 - "GET /api/dataset?page=1&limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53051 - "GET /api/dataset?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53052 - "GET /api/dataset/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56570 - "GET /api/dataset?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59914 - "GET /api/dataset/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62224 - "GET /api/analytics/all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61876 - "GET /api/analytics/all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57927 - "GET /api/metrics/confusion/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57928 - "GET /api/metrics/folds/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63669 - "GET /api/metrics/confusion/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63670 - "GET /api/metrics/folds/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65371 - "GET /api/metrics/confusion/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65372 - "GET /api/metrics/folds/m3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59473 - "GET /api/metrics/confusion/m2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59474 - "GET /api/metrics/folds/m2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60513 - "GET /api/analytics/all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52710 - "GET /api/dataset?page=1&limit=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52712 - "GET /api/dataset/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59999 - "GET /api/dataset?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60000 - "GET /api/dataset/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58654 - "GET /api/dataset?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "GET /api/dataset/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55440 - "GET /api/dataset?page=2&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63812 - "GET /api/dataset?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61347 - "GET /api/dataset?page=2&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54442 - "GET /api/dataset?page=3&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54003 - "GET /api/dataset?page=4&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58452 - "GET /api/dataset?page=5&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60701 - "GET /api/dataset?page=6&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50373 - "GET /api/dataset?page=7&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56981 - "GET /api/dataset?page=8&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50101 - "GET /api/dataset?page=7&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65402 - "GET /api/dataset?page=6&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50064 - "GET /api/dataset?page=5&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63973 - "GET /api/dataset?page=4&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54660 - "GET /api/dataset?page=3&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52719 - "GET /api/dataset?page=2&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49325 - "GET /api/dataset?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49326 - "GET /api/dataset/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49329 - "GET /api/dataset?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49331 - "GET /api/dataset/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49327 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49333 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62836 - "GET /api/metrics/confusion/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62837 - "GET /api/metrics/folds/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62444 - "GET /api/metrics/confusion/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62446 - "GET /api/metrics/folds/m4 HTTP/1.1" 200 OK
+ INFO:     127.0.0.1:59373 - "GET /api/metrics/folds/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59372 - "GET /api/metrics/confusion/m4 HTTP/1.1" 200 OK
+ [analytics] cache written -> D:\Orion\orion\data\analytics_cache.json
+[inference] Load failed: No module named 'torch' — using fallback
+[analytics] cache written -> D:\Orion\orion\data\analytics_cache.json
+[inference] Load failed: No module named 'torch' — using fallback
+INFO:     127.0.0.1:61723 - "GET /api/metrics/confusion/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61724 - "GET /api/metrics/folds/m4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63738 - "GET /api/dataset/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63739 - "GET /api/dataset?page=1&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50111 - "GET /api/dataset/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50113 - "GET /api/dataset?page=1&limit=20 HTTP/1.1" 200 OK

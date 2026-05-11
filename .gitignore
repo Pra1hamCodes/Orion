@@ -1,0 +1,16 @@
+models/
+data/*.csv
+data/analytics_cache.json
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.pkl
+orion.db
+node_modules/
+dist/
+.vite/
+frontend/.env
+backend/.venv/
+*.egg-info/
+.DS_Store
